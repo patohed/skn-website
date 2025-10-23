@@ -1,12 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
       {/* Video Background */}
       <div className="absolute inset-0 w-full h-full">
         <video
@@ -86,26 +86,7 @@ export default function Hero() {
             </p>
           </motion.div>
 
-          {/* CTA Buttons */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.8, duration: 0.8 }}
-            className="flex flex-wrap justify-center gap-4 md:gap-6"
-          >
-            <Link
-              href="/portfolio"
-              className="glass px-8 py-4 rounded-full font-semibold text-gray-900 dark:text-white hover:scale-105 transition-all duration-300 shadow-glass-lg hover:bg-gray-200 dark:hover:bg-white/10 backdrop-blur-md"
-            >
-              Ver Portafolio
-            </Link>
-            <Link
-              href="/creative-direction"
-              className="bg-gray-900 text-white dark:bg-white dark:text-black px-8 py-4 rounded-full font-semibold hover:scale-105 transition-all duration-300 shadow-3d hover:bg-gray-800 dark:hover:bg-gray-200"
-            >
-              Dirección Creativa
-            </Link>
-          </motion.div>
+
 
           {/* Language selector */}
           <motion.div
@@ -123,16 +104,6 @@ export default function Hero() {
           </motion.div>
         </motion.div>
 
-        {/* Scroll indicator */}
-        <motion.div
-          className="absolute bottom-12 left-1/2 transform -translate-x-1/2"
-          animate={{ y: [0, 12, 0] }}
-          transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-        >
-          <div className="glass p-3 rounded-full backdrop-blur-md">
-            <ArrowDown className="w-6 h-6 text-gray-600 dark:text-gray-400" />
-          </div>
-        </motion.div>
       </div>
     </section>
   );
